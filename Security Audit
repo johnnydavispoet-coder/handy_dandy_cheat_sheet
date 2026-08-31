@@ -9,6 +9,7 @@ Phase	Purpose	Key Activities	Deliverables
 7. Reporting	Communicate results to management.	Write executive summary, technical findings, recommendations, risk ratings, compliance status.	Final Audit Report
 8. Remediation	Fix identified security issues.	Apply patches, improve policies, update configurations, implement new controls.	Remediation Plan
 9. Follow-Up Audit	Verify corrective actions were completed.	Re-test vulnerabilities, confirm controls are effective, close findings.	Follow-Up Report
+
 Security Audit Checklist
 1. Define Scope
 Identify systems
