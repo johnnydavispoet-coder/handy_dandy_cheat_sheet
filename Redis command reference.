@@ -1,0 +1,10 @@
+Data Type	Create	Read / Retrieve	Update / Add	Delete
+String	SET key value	GET key	SET key value	DEL key
+Hash	HSET key field value	HGETALL key	HSET key field value	HDEL key field
+List	LPUSH key value	LRANGE key 0 -1	RPUSH key value	LREM key 0 value
+Set	SADD key value	SMEMBERS key	SADD key value	SREM key value
+Sorted Set	ZADD key score member	ZRANGE key 0 -1 WITHSCORES	ZINCRBY key amount member	ZREM key member
+Stream	XADD key * field value	XRANGE key - +	XADD key * field value	XDEL key entryID
+Bitmap	SETBIT key offset 1	GETBIT key offset	SETBIT key offset 1	SETBIT key offset 0
+HyperLogLog	PFADD key value	PFCOUNT key	PFADD key value	DEL key
+Geospatial	GEOADD key lon lat member	GEOPOS key member	GEOADD key lon lat member	ZREM key member
